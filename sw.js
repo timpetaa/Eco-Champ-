@@ -1,6 +1,6 @@
 // Service worker Eco Champ!: menyimpan file game agar bisa dimainkan tanpa internet.
 // Naikkan angka versi setiap kali index.html diubah supaya HP mengambil versi terbaru.
-const CACHE = 'eco-champ-v4';
+const CACHE = 'eco-champ-v7';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
